@@ -1,0 +1,11 @@
+{
+  "name": "type-style",
+  "version": "1.0.0",
+  "description": "type.style — Interactive 3D Botanical Typography Studio by Shaik Ubaidullah",
+  "private": true,
+  "scripts": {
+    "dev": "python3 -m http.server 4173",
+    "deploy:netlify": "netlify deploy --prod --dir=."
+  },
+  "author": "Shaik Ubaidullah"
+}
